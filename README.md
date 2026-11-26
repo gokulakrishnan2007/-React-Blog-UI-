@@ -1,16 +1,38 @@
-# React + Vite
+# React Blog Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## About the Project
 
-Currently, two official plugins are available:
+This is a React Blog Website developed using React JS. It displays blog posts based on different categories such as Full Stack Development, Data Science, Cyber Security, and AI.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Users can browse blog cards and click on a blog to view its detailed content.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Display all blog posts.
+- Filter blogs by category.
+- View individual blog details.
+- Responsive design for mobile and desktop.
+- Navigation using React Router.
+- Reusable React components.
 
-## Expanding the ESLint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React JS
+- JavaScript
+- HTML
+- CSS
+- React Router DOM
+
+## Project Structure
+
+- Header
+- Navbar
+- BlogCard
+- All Blogs
+- Full Stack
+- Data Science
+- Cyber Security
+- AI
+- Blog Details
+
+## How to
